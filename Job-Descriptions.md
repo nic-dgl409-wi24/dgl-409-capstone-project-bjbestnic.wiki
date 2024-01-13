@@ -167,7 +167,7 @@ Experience:
 
 UX: 5 years (required)
 
-## Crowdstrike Machine Learning Engineer
+## Machine Learning Engineer, Crowdstrike
 (from LinkedIn: https://www.linkedin.com/jobs/search/?currentJobId=3789455476&f_WT=2&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&refresh=true&start=50)
 #WeAreCrowdStrike and our mission is to stop breaches. As a global leader in cybersecurity, our team changed the game. Since our inception, our market leading cloud-native platform has offered unparalleled protection against the most sophisticated cyberattacks. We’re looking for people with limitless passion, a relentless focus on innovation and a fanatical commitment to the customer to join us in shaping the future of cybersecurity. Consistently recognized as a top workplace, CrowdStrike is committed to cultivating an inclusive, remote-first culture that offers people the autonomy and flexibility to balance the needs of work and life while taking their career to the next level. Interested in working for a company that sets the standard and leads with integrity? Join us on a mission that matters - one team, one fight.
 
