@@ -73,3 +73,97 @@ Work remote: work from anywhere in Canada. If you're in Montreal or Toronto, you
 We understand that potential can be just as valuable as experience. If you're eager to learn, grow, and contribute to the mission but worry that you may not have the "right" experience, we still want you to apply. We encourage applications from everyone, regardless of background and life experience. We're firm believers that a little bit of slope makes up for a lot of y-intercept.
 
 Please note that while all of our roles are remote, we are a Canadian company and will not be sponsoring visas for this position. You must be eligible to work in Canada to be selected.
+
+## HF/UX Researcher
+Senior UX, C4i Training & Technology
+
+C4i Training & Technology is looking for a Human Factors (HF) /User Experience (UX) researcher for its portfolio of products. The candidate will be responsible for participation in an interdisciplinary integrated project team consisting of Human Factors and designers. You will work closely with Systems Engineering software and firmware development teams to define the problem space and end user needs while advocating and expressing those needs to the engineering and development community. The successful candidate will demonstrate the ability to apply human factors principles, research, and usability testing within a user centred design process to ensure usable interfaces for our customers.
+
+Security Clearance Requirements:
+
+Must be a resident of Canada and not have any restrictions that would prevent the granting of a security clearance (https://www.tpsgc-pwgsc.gc.ca/esc-src/personnel/information-eng.html#a2.2.1).
+
+Travel Required:
+
+Infrequent
+
+Responsibilities:
+
+· Guide research activities to define current customer pain points and map ideal future experiences
+
+· Help define product requirements and understand user workflows to assist design and product teams in iterating through product discovery.
+
+· Development of Human Factors artefacts and design prototypes in a variety of mediums and fidelity as appropriate.
+
+· Guide in-person interviews, and remote sessions
+
+· Facilitate research through collection, analysis and producing insights to lead the team towards user outcomes.
+
+· Prepare recommendations and deliver presentations to influence and guide key stakeholders to better understand.
+
+· ·Participate in collaborative design workshops and planning meetings
+
+Requirements:
+
+· Master’s degree in Human Factors Engineering, Industrial Design, Psychology Kinesiology, Computer Science, Systems Design Ergonomics, Cognitive studies or related discipline with course work in human factors engineering/ergonomics/human computer interaction.
+
+· 5+ years of experience working as a Human Factors Engineer (HFE) or User Experience (UX) Researcher.
+
+· Collaborating with various stakeholders to plan research so we can better understand our users and reveal new opportunities.
+
+· Employing human factors principles, standards, and research to design to ensure a more effective and usable user interface.
+
+· Communicating user needs through analysis and human factors requirements for the user interface design both written, verbally and to advocate for a design within an integrated design team environment.
+
+· Planning, and Executing User Analysis (personas, function analysis, task analysis etc.), Interviews, Ethnographic research and in-person Usability Test events with the end user community.
+
+· Experience in analysing the results of the user analysis and testing and creating artefacts and reports based on human factors data analysis to identify the end user needs (excluding website analytics). Once issues and improvements have been identified, working with the design teams by advocating for priorities of the required changes.
+
+· Able to work independently with strong problem-solving skills, a passion for the end user needs and creativity.
+
+Optional Competencies:
+
+· Experience with working within a large development program.
+
+· Experience with engineering documentation and MIL standards such as MIL-STD 1472.
+
+· Experience working with complex products and stand alone applications that include a hardware component.
+
+· Experience with user testing and ethical obligations in doing such work, workload analysis, task analysis, and the creation of non-biased surveys.
+
+About Us:
+
+C4i Training & Technology is a software innovation and training services company that specializes in military constructive simulations, as well as collaboration and planning software. We have an informal and flexible work culture that is centered on collaboration and teamwork. We offer competitive remuneration and other benefits including free parking, a casual dress-code and company-sponsored events.
+
+Job Types: Permanent, Full-time
+
+Benefits:
+
+Casual dress
+Dental care
+Extended health care
+On-site parking
+Paid time off
+Vision care
+Work from home
+Flexible Language Requirement:
+
+French not required
+Schedule:
+
+Monday to Friday
+Supplemental pay types:
+
+Bonus pay
+Ability to commute/relocate:
+
+Calgary, AB T1Y 5R8: reliably commute or plan to relocate before starting work (required)
+Application question(s):
+
+Do you have experience working in an engineering centric environment or on large technology projects with standardized process and methodology such as PMI, MIL-STD, SAFe, ISO?
+Education:
+
+Master's Degree (required)
+Experience:
+
+UX: 5 years (required)
