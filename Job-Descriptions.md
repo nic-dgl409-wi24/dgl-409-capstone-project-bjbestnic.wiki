@@ -1,4 +1,4 @@
-## Software Development Manager
+## Software Development Manager, Foodee
 Foodee is looking for a Manager, Software Development. Our marketplace is evolving and our customers are demanding more product capabilities and more flexibility with the current feature set. As a member of the Technology leadership team, you will have the chance to help guide delivery for a few of our amazing teams AND work with some amazingly talented developers in the process.
 Reporting to the CTO, you will be responsible for ensuring that roadmap timelines for development are feasible, that your team(s) is/are pointed in the right direction, unblocked, delivering consistently and that your people are happy and consistently challenged. The department is poised for growth and along with that comes many opportunities to learn different skills both technical and non.
 
@@ -24,14 +24,13 @@ CTO
 DIRECT REPORTS*
 Software & QA Automation Developers
 
+## Senior Data Scientist, Risk, Shakepay
 Data Scientist, Risk
 Join our small, fiery team on our mission to usher in the Bitcoin golden age.
 
 About Shakepay
 
 Shakepay is on a mission to usher in a Bitcoin golden age, where Canadians have access to Bitcoin-friendly, secure, and rewarding financial services. When Shakepay launched in 2015, it quickly became one of Canada's fastest-growing financial institutions. Backed by top venture capitalists having raised $44M+ and trusted by over one million Canadians and counting, Shakepay is reimagining banking for the digital age. People who choose careers at Shakepay are helping shape a future of financial inclusion, opportunity, and prosperity for all Canadians.
-
-## Senior Data Scientist, Risk
 
 Identifying and minimizing fraudulent activity is a critical and ongoing endeavor in fintech, and as one of the leading money apps for Canadians Shakepay is no different. As a Senior Data Scientist on the Risk squad, your mandate will be to conduct investigations and help build fraud detection systems that identify and stop bad actors and keep our platform secure for our customers. You will work in a cross-functional team with PMs, fraud and compliance experts, and software developers in a role with impact across the business and customer base.
 
@@ -74,7 +73,7 @@ We understand that potential can be just as valuable as experience. If you're ea
 
 Please note that while all of our roles are remote, we are a Canadian company and will not be sponsoring visas for this position. You must be eligible to work in Canada to be selected.
 
-## HF/UX Researcher
+## HF/UX Researcher, C4i
 Senior UX, C4i Training & Technology
 
 C4i Training & Technology is looking for a Human Factors (HF) /User Experience (UX) researcher for its portfolio of products. The candidate will be responsible for participation in an interdisciplinary integrated project team consisting of Human Factors and designers. You will work closely with Systems Engineering software and firmware development teams to define the problem space and end user needs while advocating and expressing those needs to the engineering and development community. The successful candidate will demonstrate the ability to apply human factors principles, research, and usability testing within a user centred design process to ensure usable interfaces for our customers.
